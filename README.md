@@ -1,6 +1,16 @@
+---
+title: TDS Project 1 LLM Builder
+emoji: 🚀
+colorFrom: blue
+colorTo: red
+sdk: docker
+pinned: false
+app_port: 7860
+---
+
 # TDS Project 1 - LLM Code Deployment Agent
 
-This is an automated agent that receives tasks, generates code using LLM, and deploys to GitHub Pages.
+Automated agent for IITM TDS Project 1. Receives tasks, generates code using LLM, and deploys to GitHub Pages.
 
 ## API Endpoint
 
